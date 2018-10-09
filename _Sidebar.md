@@ -1,1 +1,1 @@
-The wiki is locked to editing at this time.
+**Notice: **The wiki is locked to editing at this time.
